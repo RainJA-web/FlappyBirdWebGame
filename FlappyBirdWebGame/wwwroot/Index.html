@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Web Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div id="gameUI">
+            <h2 id="currentScore">Điểm: 0</h2>
+
+            <div id="startScreen">
+                <h1>FLAPPY BIRD WEB GAME</h1>
+                <p>Nhấn **SPACE** hoặc **Click** để bắt đầu và nhảy!</p>
+                <p>Sử dụng C# API để lưu điểm.</p>
+            </div>
+
+            <div id="gameOverScreen" style="display: none;">
+                <h1 class="game-over-title">GAME OVER</h1>
+                <p>Điểm của bạn: <span id="finalScore">0</span></p>
+                <input type="text" id="playerNameInput" placeholder="Nhập tên của bạn (tối đa 15 ký tự)" maxlength="15">
+                <button onclick="saveScoreAndRestart()">Lưu Điểm & Chơi Lại</button>
+            </div>
+
+            <div id="highScoreBoard">
+                <h2>🏆 TOP 10 HIGH SCORES</h2>
+                <ul id="highScoreList">
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
